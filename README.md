@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1616-split-two-strings-to-make-palindrome](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1616-split-two-strings-to-make-palindrome) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1927-sum-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |

@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1872-stone-game-viii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SamayMaheshwari/LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
@@ -497,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1267-count-servers-that-communicate](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1267-count-servers-that-communicate) |
 | [1301-number-of-paths-with-max-score](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1301-number-of-paths-with-max-score) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/SamayMaheshwari/LEETCODE/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SamayMaheshwari/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3643-flip-square-submatrix-vertically](https://github.com/SamayMaheshwari/LEETCODE/tree/master/3643-flip-square-submatrix-vertically) |

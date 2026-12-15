@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -397,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1254-number-of-closed-islands](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1267-count-servers-that-communicate) |
 | [1382-balance-a-binary-search-tree](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1382-balance-a-binary-search-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/SamayMaheshwari/LEETCODE/tree/master/3310-remove-methods-from-project) |
@@ -499,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1267-count-servers-that-communicate](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1267-count-servers-that-communicate) |
 | [1301-number-of-paths-with-max-score](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1301-number-of-paths-with-max-score) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [1992-find-all-groups-of-farmland](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/SamayMaheshwari/LEETCODE/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SamayMaheshwari/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |

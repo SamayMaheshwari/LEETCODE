@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0832-flipping-an-image](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0832-flipping-an-image) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1616-split-two-strings-to-make-palindrome](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1616-split-two-strings-to-make-palindrome) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/SamayMaheshwari/LEETCODE/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [1882-process-tasks-using-servers](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/SamayMaheshwari/LEETCODE/tree/master/2029-stone-game-ix) |

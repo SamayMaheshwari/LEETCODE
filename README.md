@@ -409,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0404-sum-of-left-leaves](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0938-range-sum-of-bst](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0938-range-sum-of-bst) |
 | [1202-smallest-string-with-swaps](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0301-remove-invalid-parentheses](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0301-remove-invalid-parentheses) |
 | [0404-sum-of-left-leaves](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -493,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0401-binary-watch](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0401-binary-watch) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0645-set-mismatch](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0693-binary-number-with-alternating-bits) |
 | [0832-flipping-an-image](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0832-flipping-an-image) |
 | [1386-cinema-seat-allocation](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1386-cinema-seat-allocation) |
@@ -547,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/SamayMaheshwari/LEETCODE/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/SamayMaheshwari/LEETCODE/tree/master/1140-stone-game-ii) |
